@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.paivaric/alttiva-pinturas-prediais",
+  "title": "Alttiva Pinturas Prediais",
+  "description": "Consulte obras do portfólio e guias de pintura predial da Alttiva (SP e Vale do Paraíba).",
+  "version": "1.0.0",
+  "websiteUrl": "https://alttiva.com.br",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alttiva-pinturas-prediais.base44.app/api/mcp"
+    }
+  ]
+}
